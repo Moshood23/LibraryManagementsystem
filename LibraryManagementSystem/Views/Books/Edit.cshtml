@@ -1,0 +1,53 @@
+﻿@model LibraryManagementSystem.Models.Book
+@{
+    ViewBag.Title = "Edit Book";
+}
+
+<div class="card">
+    <div class="card-header bg-warning text-white">
+        <h3><i class="fas fa-edit"></i> Edit Book</h3>
+    </div>
+    <div class="card-body">
+        @using (Html.BeginForm("Edit", "Books", FormMethod.Post))
+        {
+            @Html.AntiForgeryToken()
+            @Html.HiddenFor(m => m.Id)
+            @Html.HiddenFor(m => m.Status)
+            @Html.HiddenFor(m => m.BorrowedByMemberId)
+            @Html.HiddenFor(m => m.BorrowedDate)
+
+            <div class="form-group">
+                @Html.LabelFor(m => m.Title, new { @class = "font-weight-bold" })
+                @Html.TextBoxFor(m => m.Title, new { @class = "form-control" })
+                @Html.ValidationMessageFor(m => m.Title, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(m => m.Author, new { @class = "font-weight-bold" })
+                @Html.TextBoxFor(m => m.Author, new { @class = "form-control" })
+                @Html.ValidationMessageFor(m => m.Author, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(m => m.ISBN, new { @class = "font-weight-bold" })
+                @Html.TextBoxFor(m => m.ISBN, new { @class = "form-control" })
+                @Html.ValidationMessageFor(m => m.ISBN, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(m => m.PublicationYear, new { @class = "font-weight-bold" })
+                @Html.TextBoxFor(m => m.PublicationYear, new { @class = "form-control", type = "number" })
+                @Html.ValidationMessageFor(m => m.PublicationYear, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="form-group">
+                <button type="submit" class="btn btn-warning">
+                    <i class="fas fa-save"></i> Update Book
+                </button>
+                <a href="@Url.Action("Index")" class="btn btn-secondary">
+                    <i class="fas fa-times"></i> Cancel
+                </a>
+            </div>
+        }
+    </div>
+</div>

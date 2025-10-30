@@ -1,0 +1,57 @@
+﻿@model LibraryManagementSystem.Models.Member
+@{
+    ViewBag.Title = "Member Details";
+    var borrowedBooks = ViewBag.BorrowedBooks as IEnumerable<LibraryManagementSystem.Models.Book>;
+}
+
+<div class="card">
+    <div class="card-header bg-info text-white">
+        <h3><i class="fas fa-user"></i> Member Details</h3>
+    </div>
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">Name:</dt>
+            <dd class="col-sm-9">@Model.Name</dd>
+            <dt class="col-sm-3">Email:</dt>
+            <dd class="col-sm-9">@Model.Email</dd>
+            <dt class="col-sm-3">Phone:</dt>
+            <dd class="col-sm-9">@Model.Phone</dd>
+            <dt class="col-sm-3">Member Since:</dt>
+            <dd class="col-sm-9">@Model.MemberSince.ToString("MMMM dd, yyyy")</dd>
+        </dl>
+
+        <h4 class="mt-4"><i class="fas fa-book"></i> Currently Borrowed Books</h4>
+        @if (borrowedBooks != null && borrowedBooks.Any())
+        {
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Author</th>
+                        <th>Borrowed Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var book in borrowedBooks)
+                    {
+                        <tr>
+                            <td>@book.Title</td>
+                            <td>@book.Author</td>
+                            <td>@book.BorrowedDate?.ToString("MM/dd/yyyy")</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+        else
+        {
+            <div class="alert alert-info">
+                <i class="fas fa-info-circle"></i> No books currently borrowed.
+            </div>
+        }
+
+        <a href="@Url.Action("Index")" class="btn btn-secondary">
+            <i class="fas fa-arrow-left"></i> Back to List
+        </a>
+    </div>
+</div>

@@ -1,18 +1,37 @@
-﻿public class Book
-{
-    public int Id { get; set; }
-    public string Title { get; set; }
-    public string Author { get; set; }
-    public string ISBN { get; set; }
-    public bool IsAvailable { get; set; } = true;
-    public DateTime? PublishedDate { get; set; }
+﻿using System;
+using System.ComponentModel.DataAnnotations;
 
-    public Book(int id, string title, string author, string isbn)
+namespace LibraryManagementSystem.Models
+{
+    public class Book
     {
-        Id = id;
-        Title = title;
-        Author = author;
-        ISBN = isbn;
+        public int Id { get; set; }
+
+        [Required(ErrorMessage = "Title is required")]
+        [StringLength(200)]
+        public string Title { get; set; }
+
+        [Required(ErrorMessage = "Author is required")]
+        [StringLength(100)]
+        public string Author { get; set; }
+
+        [Required(ErrorMessage = "ISBN is required")]
+        [StringLength(13, MinimumLength = 10)]
+        public string ISBN { get; set; }
+
+        [Range(1000, 9999)]
+        public int PublicationYear { get; set; }
+
+        public BookStatus Status { get; set; }
+
+        public int? BorrowedByMemberId { get; set; }
+
+        public DateTime? BorrowedDate { get; set; }
+    }
+
+    public enum BookStatus
+    {
+        Available,
+        Borrowed
     }
 }
-

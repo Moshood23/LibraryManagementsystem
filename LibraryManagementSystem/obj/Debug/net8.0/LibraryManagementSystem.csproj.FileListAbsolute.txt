@@ -31,3 +31,17 @@ C:\Users\aolan\source\repos\LibraryManagementSystem\LibraryManagementSystem\obj\
 C:\Users\aolan\source\repos\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.pdb
 C:\Users\aolan\source\repos\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.genruntimeconfig.cache
 C:\Users\aolan\source\repos\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\ref\LibraryManagementSystem.dll
+C:\Users\aolan\source\repos\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.sourcelink.json
+C:\Users\aolan\source\repos\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.csproj.AssemblyReference.cache
+C:\Users\aolan\source\repos\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Web.config
+C:\Users\aolan\source\repos\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.Web.Mvc.dll
+C:\Users\aolan\source\repos\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.Web.Razor.dll
+C:\Users\aolan\source\repos\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.Web.Helpers.dll
+C:\Users\aolan\source\repos\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.Web.WebPages.Deployment.dll
+C:\Users\aolan\source\repos\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.Web.WebPages.Razor.dll
+C:\Users\aolan\source\repos\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\System.Web.WebPages.dll
+C:\Users\aolan\source\repos\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Owin.dll
+C:\Users\aolan\source\repos\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Owin.Host.SystemWeb.dll
+C:\Users\aolan\source\repos\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Microsoft.Web.Infrastructure.dll
+C:\Users\aolan\source\repos\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\net8.0\Owin.dll
+C:\Users\aolan\source\repos\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net8.0\LibraryM.4D120AE7.Up2Date

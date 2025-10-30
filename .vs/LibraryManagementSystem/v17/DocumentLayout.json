@@ -3,16 +3,164 @@
   "WorkspaceRootPath": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\models\\books.cs\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\models\\books.cs\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\views\\books\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\views\\books\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\views\\members\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\views\\members\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\views\\members\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\views\\members\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\models\\services\\memberservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\models\\services\\memberservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\models\\books.cs\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\models\\books.cs\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\models\\books.cs\\borrowedbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\models\\books.cs\\borrowedbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\models\\books.cs\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\models\\books.cs\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\models\\books.cs\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\models\\books.cs\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\controllers\\transactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\controllers\\transactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\models\\services\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\models\\services\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\models\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\models\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\models\\services\\inmemoryrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\models\\services\\inmemoryrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\models\\services\\interfaces\\itransactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\models\\services\\interfaces\\itransactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\models\\services\\interfaces\\imemberservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\models\\services\\interfaces\\imemberservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\models\\services\\interfaces\\ibooksservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\models\\services\\interfaces\\ibooksservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\models\\services\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\models\\services\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\models\\viewmodel\\reportsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\models\\viewmodel\\reportsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\models\\viewmodel\\borrowbookviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\models\\viewmodel\\borrowbookviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\librarymanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\librarymanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\web.config||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\web.config||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\app_start\\dependencyconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\app_start\\dependencyconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\views\\reports\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\views\\reports\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\views\\transactions\\return.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\views\\transactions\\return.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\views\\transactions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\views\\transactions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\views\\transactions\\borrow.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\views\\transactions\\borrow.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\views\\members\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\views\\members\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\views\\books\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\views\\books\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\views\\books\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\views\\books\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\aolan\\source\\repos\\librarymanagementsystem\\librarymanagementsystem\\views\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4298BB3-D20F-42BE-85EF-815A3A3951B4}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\views\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +170,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 13,
+          "SelectedChildIndex": 18,
           "Children": [
             {
               "$type": "Bookmark",
@@ -43,10 +191,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
             {
               "$type": "Bookmark",
@@ -77,41 +221,490 @@
               "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Member.cs",
-              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Books.cs\\Member.cs",
-              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\Books.cs\\Member.cs",
-              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Books.cs\\Member.cs",
-              "RelativeToolTip": "LibraryManagementSystem\\Models\\Books.cs\\Member.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAA+wBEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-27T11:53:51.805Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "BorrowedBook.cs",
-              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Books.cs\\BorrowedBook.cs",
-              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\Books.cs\\BorrowedBook.cs",
-              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Books.cs\\BorrowedBook.cs",
-              "RelativeToolTip": "LibraryManagementSystem\\Models\\Books.cs\\BorrowedBook.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-27T11:53:13.434Z"
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Members\\Create.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Views\\Members\\Create.cshtml",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Members\\Create.cshtml",
+              "RelativeToolTip": "LibraryManagementSystem\\Views\\Members\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T11:31:20.235Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LibraryManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T14:07:46.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MemberServices.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Services\\MemberServices.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\Services\\MemberServices.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Services\\MemberServices.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Models\\Services\\MemberServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:27:40.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Members\\Index.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Views\\Members\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Members\\Index.cshtml",
+              "RelativeToolTip": "LibraryManagementSystem\\Views\\Members\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T11:31:06.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Books\\Create.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Views\\Books\\Create.cshtml",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Books\\Create.cshtml",
+              "RelativeToolTip": "LibraryManagementSystem\\Views\\Books\\Create.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwBIAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T11:29:15.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Book.cs",
               "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Books.cs\\Book.cs",
               "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\Books.cs\\Book.cs",
               "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Books.cs\\Book.cs",
               "RelativeToolTip": "LibraryManagementSystem\\Models\\Books.cs\\Book.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwBYAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-27T11:52:31.741Z"
+              "WhenOpened": "2025-10-27T11:52:31.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MembersController.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Controllers\\MembersController.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Controllers\\MembersController.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Controllers\\MembersController.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Controllers\\MembersController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:25:56.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T12:32:02.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DataSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\DataSeeder.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\DataSeeder.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\DataSeeder.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\DataSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:40:36.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Controllers\\ReportsController.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:26:54.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Program.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T17:05:47.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:37:49.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Member.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Books.cs\\Member.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\Books.cs\\Member.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Books.cs\\Member.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Models\\Books.cs\\Member.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T11:53:51.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Books.cs\\Transaction.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\Books.cs\\Transaction.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Books.cs\\Transaction.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Models\\Books.cs\\Transaction.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T11:53:13.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Global.asax.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Global.asax.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:39:19.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TransactionsController.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Controllers\\TransactionsController.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Controllers\\TransactionsController.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Controllers\\TransactionsController.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Controllers\\TransactionsController.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAAwHwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:26:24.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAwFwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:25:25.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TransactionService.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Services\\TransactionService.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\Services\\TransactionService.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Services\\TransactionService.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Models\\Services\\TransactionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:24:13.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Services\\BookService.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\Services\\BookService.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Services\\BookService.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Models\\Services\\BookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:20:06.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "InMemoryRespository.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Services\\InMemoryRespository.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\Services\\InMemoryRespository.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Services\\InMemoryRespository.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Models\\Services\\InMemoryRespository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:19:42.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ITransactionService.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Services\\Interfaces\\ITransactionService.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\Services\\Interfaces\\ITransactionService.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Services\\Interfaces\\ITransactionService.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Models\\Services\\Interfaces\\ITransactionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:17:02.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IMemberServices.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Services\\Interfaces\\IMemberServices.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\Services\\Interfaces\\IMemberServices.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Services\\Interfaces\\IMemberServices.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Models\\Services\\Interfaces\\IMemberServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:16:26.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IBooksService.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Services\\Interfaces\\IBooksService.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\Services\\Interfaces\\IBooksService.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Services\\Interfaces\\IBooksService.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Models\\Services\\Interfaces\\IBooksService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:16:02.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Services\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\Services\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Services\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Models\\Services\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:15:35.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ReportsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\ViewModel\\ReportsViewModel.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\ViewModel\\ReportsViewModel.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\ViewModel\\ReportsViewModel.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Models\\ViewModel\\ReportsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:13:39.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BorrowBookViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\ViewModel\\BorrowBookViewModel.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\ViewModel\\BorrowBookViewModel.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\ViewModel\\BorrowBookViewModel.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Models\\ViewModel\\BorrowBookViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:13:02.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:36:25.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LibraryManagementSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\LibraryManagementSystem.csproj",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\LibraryManagementSystem.csproj",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\LibraryManagementSystem.csproj",
+              "RelativeToolTip": "LibraryManagementSystem\\LibraryManagementSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-29T12:35:09.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DependencyConfig.cs",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\App_Start\\DependencyConfig.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\App_Start\\DependencyConfig.cs",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\App_Start\\DependencyConfig.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\App_Start\\DependencyConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:38:38.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Books\\Index.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Views\\Books\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Books\\Index.cshtml",
+              "RelativeToolTip": "LibraryManagementSystem\\Views\\Books\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T11:28:40.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "LibraryManagementSystem\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwCkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T14:14:16.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Web.config",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Web.config",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Web.config",
+              "RelativeToolTip": "LibraryManagementSystem\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-28T11:41:06.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Reports\\Index.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Views\\Reports\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Reports\\Index.cshtml",
+              "RelativeToolTip": "LibraryManagementSystem\\Views\\Reports\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T11:34:16.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Transactions\\Index.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Views\\Transactions\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Transactions\\Index.cshtml",
+              "RelativeToolTip": "LibraryManagementSystem\\Views\\Transactions\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T11:32:57.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Return.cshtml",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Transactions\\Return.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Views\\Transactions\\Return.cshtml",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Transactions\\Return.cshtml",
+              "RelativeToolTip": "LibraryManagementSystem\\Views\\Transactions\\Return.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T11:32:42.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Borrow.cshtml",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Transactions\\Borrow.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Views\\Transactions\\Borrow.cshtml",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Transactions\\Borrow.cshtml",
+              "RelativeToolTip": "LibraryManagementSystem\\Views\\Transactions\\Borrow.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T11:32:25.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Members\\Details.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Views\\Members\\Details.cshtml",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Members\\Details.cshtml",
+              "RelativeToolTip": "LibraryManagementSystem\\Views\\Members\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T11:31:43.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Books\\Details.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Views\\Books\\Details.cshtml",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Books\\Details.cshtml",
+              "RelativeToolTip": "LibraryManagementSystem\\Views\\Books\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T11:30:18.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Books\\Delete.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Views\\Books\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Books\\Delete.cshtml",
+              "RelativeToolTip": "LibraryManagementSystem\\Views\\Books\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T11:29:59.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Books\\Edit.cshtml",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Views\\Books\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\aolan\\source\\repos\\LibraryManagementSystem\\LibraryManagementSystem\\Views\\Books\\Edit.cshtml",
+              "RelativeToolTip": "LibraryManagementSystem\\Views\\Books\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T11:29:32.835Z"
             }
           ]
         }

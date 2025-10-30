@@ -1,0 +1,52 @@
+﻿@model IEnumerable<dynamic>
+@{
+    ViewBag.Title = "Return Book";
+}
+
+<div class="card">
+    <div class="card-header bg-success text-white">
+        <h3><i class="fas fa-undo"></i> Return Book</h3>
+    </div>
+    <div class="card-body">
+        @if (Model != null && Model.Any())
+        {
+            <table class="table table-striped table-hover">
+                <thead class="thead-dark">
+                    <tr>
+                        <th>Book Title</th>
+                        <th>Author</th>
+                        <th>Borrowed By</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@item.Title</td>
+                            <td>@item.Author</td>
+                            <td>@item.MemberName</td>
+                            <td>
+                                @using (Html.BeginForm("Return", "Transactions", FormMethod.Post, new { style = "display:inline;" }))
+                                {
+                                    @Html.AntiForgeryToken()
+                                    <input type="hidden" name="bookId" value="@item.Id" />
+                                    <input type="hidden" name="memberId" value="@item.BorrowedByMemberId" />
+                                    <button type="submit" class="btn btn-sm btn-success" onclick="return confirm('Are you sure you want to return this book?')">
+                                        <i class="fas fa-undo"></i> Return
+                                    </button>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+        else
+        {
+            <div class="alert alert-info">
+                <i class="fas fa-info-circle"></i> No books are currently borrowed.
+            </div>
+        }
+    </div>
+</div>

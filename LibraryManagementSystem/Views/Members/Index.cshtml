@@ -1,0 +1,46 @@
+﻿@model IEnumerable<LibraryManagementSystem.Models.Member>
+@{
+    ViewBag.Title = "Members";
+}
+
+<div class="card">
+    <div class="card-header bg-primary text-white">
+        <h3><i class="fas fa-users"></i> All Members</h3>
+    </div>
+    <div class="card-body">
+        <a href="@Url.Action("Create")" class="btn btn-success mb-3">
+            <i class="fas fa-user-plus"></i> Add New Member
+        </a>
+        <table class="table table-striped table-hover">
+            <thead class="thead-dark">
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Member Since</th>
+                    <th>Borrowed Books</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var member in Model)
+                {
+                    <tr>
+                        <td>@member.Name</td>
+                        <td>@member.Email</td>
+                        <td>@member.Phone</td>
+                        <td>@member.MemberSince.ToString("MM/dd/yyyy")</td>
+                        <td>
+                            <span class="badge badge-info">@member.BorrowedBookIds.Count</span>
+                        </td>
+                        <td>
+                            <a href="@Url.Action("Details", new { id = member.Id })" class="btn btn-sm btn-info">
+                                <i class="fas fa-eye"></i> Details
+                            </a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

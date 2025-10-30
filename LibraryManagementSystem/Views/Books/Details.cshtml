@@ -1,0 +1,39 @@
+﻿@model LibraryManagementSystem.Models.Book
+@{
+    ViewBag.Title = "Book Details";
+}
+
+<div class="card">
+    <div class="card-header bg-info text-white">
+        <h3><i class="fas fa-info-circle"></i> Book Details</h3>
+    </div>
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">Title:</dt>
+            <dd class="col-sm-9">@Model.Title</dd>
+            <dt class="col-sm-3">Author:</dt>
+            <dd class="col-sm-9">@Model.Author</dd>
+            <dt class="col-sm-3">ISBN:</dt>
+            <dd class="col-sm-9">@Model.ISBN</dd>
+            <dt class="col-sm-3">Publication Year:</dt>
+            <dd class="col-sm-9">@Model.PublicationYear</dd>
+            <dt class="col-sm-3">Status:</dt>
+            <dd class="col-sm-9">
+                @if (Model.Status == LibraryManagementSystem.Models.BookStatus.Available)
+                {
+                    <span class="badge badge-success">Available</span>
+                }
+                else
+                {
+                    <span class="badge badge-warning">Borrowed</span>
+                }
+            </dd>
+        </dl>
+        <a href="@Url.Action("Index")" class="btn btn-secondary">
+            <i class="fas fa-arrow-left"></i> Back to List
+        </a>
+        <a href="@Url.Action("Edit", new { id = Model.Id })" class="btn btn-warning">
+            <i class="fas fa-edit"></i> Edit
+        </a>
+    </div>
+</div>
